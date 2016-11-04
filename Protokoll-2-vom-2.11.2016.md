@@ -17,7 +17,7 @@ ___Teilnehmer:___ Thorsten, Robert, Christopher, Steven, Blakowski
 * Thorsten: Durchstich Spracherkennung; Blakowski Github Zugang
 * Robert: DevVM + Softwarearchitektur (Epic/Issue 20)
 * Christopher: Refactoring; Einarbeitung MensaApp
-* Steven: Wiki als Drive Alternative einrichten; Zenhub Board überarbeiten (Bezeichnungen...); Protokoll; Linzenfreiheit von Google Spracherkennung prüfen; Epics/Issues definieren/verfeinern; Google-Store Richtlinien; Milestone definieren (nächste Woche)
+* Steven: Wiki als Drive Alternative einrichten; Zenhub Board überarbeiten (Bezeichnungen...); Protokoll; Lizenzfreiheit von Google Spracherkennung prüfen; Epics/Issues definieren/verfeinern; Google-Store Richtlinien; Milestone definieren (nächste Woche)
 * Sascha: Epics/Issues definieren/verfeinern; Google-Store Richtlinien
 
 
