@@ -2,3 +2,5 @@
 * [Notifications - Ende 2015](http://www.developer.com/ws/android/development-tools/getting-notifications-from-android-wearables.html)
 * [Understanding the Android Wear architecture](https://www.packtpub.com/mapt/book/Application-Development/9781785280153/1/ch01lvl1sec09/Understanding%20the%20Android%20Wear%20architecture)
 * [How To Develop an Android Wear Application - ALT!](http://www.programmableweb.com/news/how-to-develop-android-wear-application/how-to/2014/10/17)
+
+* [Syncing Data Items](https://developer.android.com/training/wearables/data-layer/data-items.html)
