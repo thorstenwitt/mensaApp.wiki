@@ -1,7 +1,7 @@
 ## **Protokoll 						2. Meeting 2.11.16**
 ___Teilnehmer:___ Thorsten, Robert, Christopher, Steven, Blakowski
 
-**_Vorstellungen gegenüber Blakowski:_**
+**_Vorstellungen gegenüber Prof. Blakowski:_**
 * Zenhub vorgestellt (Erweiterung für Github)
 * Epics präsentiert (die mindestens ready sind)
 * Scrum Rollen erläutert
