@@ -23,7 +23,7 @@ Machbarkeit / Risiken erörtern
 Als Kanban Board soll statt der zuerst forcierten Wekan Lösung waffle.io als Projektwerkzeug genutzt werden 
 
 ___Ausblick:___
-* Zugänge an Herr Blakowski schicken (etwa für das SCM)
+* Zugänge an Prof. Blakowski schicken (etwa für das SCM)
 * Projektumgebung für Team bereitstellen (VM aufsetzen..)
 * Einarbeitung waffle.io / github
 * Steven und Sascha sprechen mit Mensaverantwortlichen bezgl. Lizenzfreiheit zur Nutzung des Mensaplans und ggf. vorhandener API
