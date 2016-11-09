@@ -7,4 +7,6 @@
 * [Deutsche Developer Console Hilfe](https://support.google.com/googleplay/android-developer#topic=3450769)
 * [Englisch Developer Google Play Licensing](https://developer.android.com/google/play/licensing/index.html)
 
+**Google Voice Actions/Sprachsteuerung**
 
+* [Voice Actions/Sprachsteuerung](https://developers.google.com/voice-actions/)
