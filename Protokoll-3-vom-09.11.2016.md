@@ -17,7 +17,8 @@ Einarbeitung Datenschnittstelle:
 
 Datensynchronisierungsmodul:
 * Siehe Iss#20 Code-Redundanzen: im Falle des Data-Sync-Modules im Moment keinen Handlungsbedarf
-_Technischer Durchstich:_
+
+Technischer Durchstich:
 * Erfolgreich
 
 Refactoring:
