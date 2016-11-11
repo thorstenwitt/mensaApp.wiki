@@ -9,6 +9,8 @@
 * [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html)
 * [Englisch Localization Checklist](https://developer.android.com/distribute/tools/localization-checklist.html)
 
+* [deutsch Alpha-/Betatest einrichten](https://support.google.com/googleplay/android-developer/answer/3131213?hl=de)
+
 * [Englisch Alternative Distribution Options](https://developer.android.com/distribute/tools/open-distribution.html)
 
 **Google Voice Actions/Sprachsteuerung**
@@ -17,4 +19,4 @@
 
 **Google Play Store (Designer)**
 
-* [Up and running with material design](https://developer.android.com/design/index.html)
+* [Englisch  Up and running with material design](https://developer.android.com/design/index.html)
