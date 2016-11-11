@@ -10,3 +10,7 @@
 **Google Voice Actions/Sprachsteuerung**
 
 * [Voice Actions/Sprachsteuerung](https://developers.google.com/voice-actions/)
+
+**Google Play Store (Designer)**
+
+* [Up and running with material design](https://developer.android.com/design/index.html)
