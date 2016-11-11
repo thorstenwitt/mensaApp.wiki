@@ -9,6 +9,8 @@
 * [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html)
 * [Englisch Localization Checklist](https://developer.android.com/distribute/tools/localization-checklist.html)
 
+* [Englisch Alternative Distribution Options](https://developer.android.com/distribute/tools/open-distribution.html)
+
 **Google Voice Actions/Sprachsteuerung**
 
 * [Voice Actions/Sprachsteuerung](https://developers.google.com/voice-actions/)
