@@ -5,4 +5,4 @@
 
 * [Syncing Data Items](https://developer.android.com/training/wearables/data-layer/data-items.html)
 
-*[Setting Up Google Play Services](https://developers.google.com/android/guides/setup)
+* [Setting Up Google Play Services](https://developers.google.com/android/guides/setup)
