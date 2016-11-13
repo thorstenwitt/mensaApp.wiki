@@ -4,3 +4,5 @@
 * [How To Develop an Android Wear Application - ALT!](http://www.programmableweb.com/news/how-to-develop-android-wear-application/how-to/2014/10/17)
 
 * [Syncing Data Items](https://developer.android.com/training/wearables/data-layer/data-items.html)
+
+*[Setting Up Google Play Services](https://developers.google.com/android/guides/setup)
