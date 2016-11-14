@@ -3,7 +3,7 @@
 * [Richtlinienübersicht](https://play.google.com/intl/de/about/developer-content-policy/)
 
 **Google Play Store (Developer)**
-
+* [Englisch Qualitätsrichtlinien](https://developer.android.com/distribute/essentials/quality/core.html)
 * [Deutsche Developer Console Hilfe](https://support.google.com/googleplay/android-developer#topic=3450769)
 * [Englisch Developer Google Play Licensing](https://developer.android.com/google/play/licensing/index.html)
 * [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html)
