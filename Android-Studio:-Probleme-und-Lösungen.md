@@ -1,1 +1,2 @@
 * [Unsupported method: AndroidProject.getPluginGeneration()](http://stackoverflow.com/questions/39591531/unsupported-method-androidproject-getplugingeneration-while-running-project)
+* [Gradle / AS findet JDK nicht](http://stackoverflow.com/questions/30328994/invalid-gradle-jdk-configuration-found/30521215#30521215)
