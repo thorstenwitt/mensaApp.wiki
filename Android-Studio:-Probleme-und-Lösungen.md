@@ -1,0 +1,1 @@
+* [Unsupported method: AndroidProject.getPluginGeneration()](http://stackoverflow.com/questions/39591531/unsupported-method-androidproject-getplugingeneration-while-running-project)
