@@ -2,11 +2,17 @@
 ___Teilnehmer:___ Alle
 
 **_Festlegungen:_**
-* Mail an Barsow (Studentenwerk) bzgl. Xml-Datei (Was soll angesprochen werden?)
-*
+* Mail an Barsow (Studentenwerk) bzgl. Xml-Datei geschrieben
+* In Zukunft bei Mails, alle Teammitglieder in BCC
+* Jede Woche vor Meeting aktuelles Build hochladen
+* #49 erstellt und Sascha/Steven assigned
+
 
 **_Agenda (Milestone II):_**
-* 
+* #41,44,7,19,27 --> Closed
+* #43 Thorsten assigned (vorher Christopher)
+* #43/45 --> In Progress
+
 
 **_Ausblick:_**
 * 
