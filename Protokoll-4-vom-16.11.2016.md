@@ -5,8 +5,7 @@ ___Teilnehmer:___ Alle
 * 
 
 **_Agenda (Milestone II):_**
-*
-
+* 
 
 **_Ausblick:_**
 * 
