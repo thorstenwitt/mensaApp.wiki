@@ -2,7 +2,8 @@
 ___Teilnehmer:___ Alle
 
 **_Festlegungen:_**
-* 
+* Mail an Barsow bzgl. Xml-Datei (Was soll angesprochen werden?)
+*
 
 **_Agenda (Milestone II):_**
 * 
