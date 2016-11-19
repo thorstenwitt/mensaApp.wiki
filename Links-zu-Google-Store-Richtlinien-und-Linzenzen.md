@@ -6,7 +6,7 @@
 * [Englisch Qualitätsrichtlinien](https://developer.android.com/distribute/essentials/quality/core.html)
 * [Deutsche Developer Console Hilfe](https://support.google.com/googleplay/android-developer#topic=3450769)
 * [Englisch Developer Google Play Licensing](https://developer.android.com/google/play/licensing/index.html)
-* [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html)
+* [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html) wichtig
 * [Englisch Localization Checklist](https://developer.android.com/distribute/tools/localization-checklist.html)
 * [deutsch Alpha-/Betatest einrichten](https://support.google.com/googleplay/android-developer/answer/3131213?hl=de)
 * [Englisch Alternative Distribution Options](https://developer.android.com/distribute/tools/open-distribution.html)
