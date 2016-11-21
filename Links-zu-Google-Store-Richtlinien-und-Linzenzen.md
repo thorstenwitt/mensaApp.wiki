@@ -1,6 +1,7 @@
 **Google Store Richtlinien (Für Entwickler)**
 
 * [Richtlinienübersicht](https://play.google.com/intl/de/about/developer-content-policy/)
+* [Google Play Vereinbarung](https://play.google.com/intl/ALL_de/about/developer-distribution-agreement.html)
 
 **Google Play Store (Developer)**
 * [Englisch Qualitätsrichtlinien](https://developer.android.com/distribute/essentials/quality/core.html)
