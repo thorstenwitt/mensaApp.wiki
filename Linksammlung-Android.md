@@ -8,3 +8,5 @@
 * [Setting Up Google Play Services](https://developers.google.com/android/guides/setup)
 * [Accessing Google Apis](https://developers.google.com/android/guides/api-client)
 * [DataLayer Beispiel](https://github.com/googlesamples/android-DataLayer/blob/master/Application/src/main/java/com/example/android/wearable/datalayer/MainActivity.java)
+
+* [Designing apps for wearable devices](https://developer.android.com/design/wear/index.html)
