@@ -9,8 +9,9 @@
 * [Englisch Developer Google Play Licensing](https://developer.android.com/google/play/licensing/index.html)
 * [Englisch Launch Checklist](https://developer.android.com/distribute/tools/launch-checklist.html) wichtig
 * [Englisch Localization Checklist](https://developer.android.com/distribute/tools/localization-checklist.html)
-* [deutsch Alpha-/Betatest einrichten](https://support.google.com/googleplay/android-developer/answer/3131213?hl=de)
+* [Deutsch Alpha-/Betatest einrichten](https://support.google.com/googleplay/android-developer/answer/3131213?hl=de)
 * [Englisch Alternative Distribution Options](https://developer.android.com/distribute/tools/open-distribution.html)
+* [Deutsch Google Play - Lizenzierungsservice](https://support.google.com/googleplay/android-developer/answer/186113?hl=de)
 
 **Google Voice Actions/Sprachsteuerung**
 
