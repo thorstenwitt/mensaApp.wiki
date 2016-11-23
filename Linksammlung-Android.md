@@ -10,3 +10,5 @@
 * [DataLayer Beispiel](https://github.com/googlesamples/android-DataLayer/blob/master/Application/src/main/java/com/example/android/wearable/datalayer/MainActivity.java)
 
 * [Designing apps for wearable devices](https://developer.android.com/design/wear/index.html)
+
+* [Hintergrundaktualisierung hinzufügen](https://developer.android.com/training/run-background-service/index.html)
