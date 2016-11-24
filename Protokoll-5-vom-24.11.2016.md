@@ -13,7 +13,7 @@ ___Teilnehmer:___ Alle
 
 
 **_Agenda (Milestone III):_**
-* Termin bestimmen mit Blakowski
+* Termin bestimmen mit Professor
 
 
 **_Ausblick:_**
