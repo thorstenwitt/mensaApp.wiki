@@ -13,15 +13,15 @@ ___Teilnehmer:___ Alle
 
 
 **_Agenda (Milestone III):_**
-* 
+* Termin bestimmen mit Blakowski
 
 
 **_Ausblick:_**
-* Steven: 
-* Thorsten: 
-* Robert: 
-* Christopher: 
-* Sascha: 
+* Steven: #10 Design, #38, #49
+* Thorsten: Setting Button weg, #10
+* Robert: #42 Refactoring
+* Christopher: #10
+* Sascha: #49, #14
 
 
-******Kommender Termin ist der 01.12.2016 um 18:00 Uhr******
+******Kommender Termin ist der .2016 um  Uhr******
