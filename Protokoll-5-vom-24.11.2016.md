@@ -9,6 +9,7 @@ ___Teilnehmer:___ Alle
 * #42 funktioniert zwar, aber "schöner machen" --> Refactoring
 * #49 Steven nochmal durchchecken
 * #38 In Ui hinzufügen
+* #10 Design anpassen und für rund gleich hinzufügen
 
 
 **_Agenda (Milestone III):_**
