@@ -2,7 +2,13 @@
 ___Teilnehmer:___ Alle
 
 **_Festlegungen:_**
-* 
+* #45 review
+* #34 closed
+* #50 android framework + jsop; choosethelicense.com; ifross checken --> In Progress
+* #14 Icon geändert(selbst erstellt) + Alpha Test eingerichtet und zu offenen Betatest geändert
+* #42 funktioniert zwar, aber "schöner machen" --> Refactoring
+* #49 Steven nochmal durchchecken
+* #38 In Ui hinzufügen
 
 
 **_Agenda (Milestone III):_**
