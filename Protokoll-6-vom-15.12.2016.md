@@ -18,11 +18,11 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 * Scrum Meeting durchgeführt mit neuem Milestone und Issues...
 
 **_Ausblick:_**
-* Steven: 
-* Thorsten: 
-* Robert: 
-* Christopher:
-* Sascha: 
+* Steven: #49, 50, 56, 57
+* Thorsten: #10, 38, 39
+* Robert: #52, 53
+* Christopher: #54, 55
+* Sascha: #49, 58
 
 
 ******Kommender Termin ist der 04.01.2016 um 14:00 Uhr******
