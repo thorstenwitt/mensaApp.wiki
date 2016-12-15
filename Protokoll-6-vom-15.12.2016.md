@@ -10,6 +10,7 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 * Demo der Android Wear präsentiert (Gerichte aufgelistet, bei Klick Preis anzeigen, Datum noch offen)
 * Feature-Wunsch: Produkt ausverkauft --> Benachrichtigung (Hintergrundaktualisierung) / [Community-Aktion]
 * Design (Round) vorgestellt 
+* Blakowski hat sich die MensaApp Phone installiert und angeschaut
 
 **_Agenda (Milestone V):_**
 * Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) --> Für Refactoring beachten
