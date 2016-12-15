@@ -25,4 +25,4 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 * Sascha: 
 
 
-******Kommender Termin ist der .2016 um  Uhr******
+******Kommender Termin ist der 04.01.2016 um 14:00 Uhr******
