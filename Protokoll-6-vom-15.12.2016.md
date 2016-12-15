@@ -7,10 +7,10 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 * Festlegung von Marketing (Presse, Ostseezeitung, Studentenwerk + FH Stralsund, Was ist besonders?, Warum Master?)
 * Rechtliches/Lizenz zusammenfassen
 * Auftritt im Store --> SEO - Möglichkeiten
-* 
+* Demo der Android Wear präsentiert (Gerichte aufgelistet, bei Klick Preis anzeigen, Datum noch offen)
 
 **_Agenda (Milestone V):_**
-* Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) 
+* Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) --> Für Refactoring beachten
 * 
 
 
