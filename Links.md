@@ -1,1 +1,0 @@
-[Scrum - auf einer Seite erklärt](http://scrum-master.de/Was_ist_Scrum/Scrum_auf_einer_Seite_erklaert)
