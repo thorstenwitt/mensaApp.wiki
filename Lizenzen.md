@@ -1,1 +1,0 @@
-[Lizenzen und co](http://www.ifross.org/)
