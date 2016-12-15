@@ -23,4 +23,4 @@
 
 **Lizenz der App**
 
-*[Übersicht von Ifross](http://www.ifross.org/)
+* [Übersicht von Ifross](http://www.ifross.org/)
