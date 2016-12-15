@@ -1,11 +1,15 @@
 ## **Protokoll 						6. Meeting 15.12.16**
-___Teilnehmer:___ Alle
+___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 
 **_Festlegungen:_**
-* 
+* Restliche Roadmap vorgestellt (Ziel: Januar)
+* Smartwatch Oberfläche steht mit Dummy-Daten (Schnittstelle gibt es schon --> muss eingebunden werden)
+* Festlegung von Marketing (Presse, Zeitung, Studentenwerk + FH Stralsund, Besondere, Warum Master?)
+* Rechtliches/Lizenz zusammenfassen
+* Auftritt im Store --> SEO - Möglichkeiten
 
-
-**_Agenda (Milestone II):_**
+**_Agenda (Milestone V):_**
+* Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) 
 * 
 
 
