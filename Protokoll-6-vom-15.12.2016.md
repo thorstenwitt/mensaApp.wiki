@@ -8,10 +8,12 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 * Rechtliches/Lizenz zusammenfassen
 * Auftritt im Store --> SEO - Möglichkeiten
 * Demo der Android Wear präsentiert (Gerichte aufgelistet, bei Klick Preis anzeigen, Datum noch offen)
+* Feature-Wunsch: Produkt ausverkauft --> Benachrichtigung (Hintergrundaktualisierung) / [Community-Aktion]
+* Design (Round) vorgestellt 
 
 **_Agenda (Milestone V):_**
 * Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) --> Für Refactoring beachten
-* 
+* Design: App schließen weg (Button)
 
 
 **_Ausblick:_**
