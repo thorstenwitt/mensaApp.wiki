@@ -15,7 +15,7 @@ ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 **_Agenda (Milestone V):_**
 * Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) --> Für Refactoring beachten
 * Design: App schließen weg (Button)
-
+* Scrum Meeting durchgeführt mit neuem Milestone und Issues...
 
 **_Ausblick:_**
 * Steven: 
