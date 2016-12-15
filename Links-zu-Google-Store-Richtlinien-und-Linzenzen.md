@@ -20,3 +20,7 @@
 **Google Play Store (Designer)**
 
 * [Englisch  Up and running with material design](https://developer.android.com/design/index.html)
+
+**Lizenz der App**
+
+*[Übersicht von Ifross](http://www.ifross.org/)
