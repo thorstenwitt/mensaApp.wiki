@@ -24,4 +24,4 @@ ___Teilnehmer:___ Alle
 * Sascha: #49, #14
 
 
-******Kommender Termin ist der .2016 um  Uhr******
+******Kommender Termin ist der 15.12.2016 um  11:00 Uhr******
