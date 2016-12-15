@@ -2,11 +2,12 @@
 ___Teilnehmer:___ Thorsten, Sascha, Robert, Steven, Prof. Blakowski
 
 **_Festlegungen:_**
-* Restliche Roadmap vorgestellt (Ziel: Januar)
+* Restliche Roadmap vorgestellt (Ziel: Januar 2017)
 * Smartwatch Oberfläche steht mit Dummy-Daten (Schnittstelle gibt es schon --> muss eingebunden werden)
-* Festlegung von Marketing (Presse, Zeitung, Studentenwerk + FH Stralsund, Besondere, Warum Master?)
+* Festlegung von Marketing (Presse, Ostseezeitung, Studentenwerk + FH Stralsund, Was ist besonders?, Warum Master?)
 * Rechtliches/Lizenz zusammenfassen
 * Auftritt im Store --> SEO - Möglichkeiten
+* 
 
 **_Agenda (Milestone V):_**
 * Daten-Schnittstelle: String-Lösung oder "Ordentlich" (Aktivity gebunden?) 
