@@ -51,7 +51,7 @@ _Kurz: Finanzamt spielt keine Rolle aufgrund kostenfreier App._
 
 -- Berechtigungen --
 
-Die App benötigt nur den Zugriff und das Abrufen der Netzwerke des Geräts (Phone, Smartwatch, Tablet)
+Die App benötigt nur den Zugriff und das Abrufen der Netzwerke des Geräts (Phone, Smartwatch, Tablet). Keine anderen besonderen Berechtigungen.
 
 _Kurz: Netzwerkzugriff und -abruf._
 
